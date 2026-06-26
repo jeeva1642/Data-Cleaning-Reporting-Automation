@@ -1,0 +1,101 @@
+TransactionID,CustomerName,Category,SaleAmount,TransactionDate,Quantity,Country
+TX1000,,books,,,,
+TX1001,MARIE CURIE,CLOTHING,1199.53,05/12/2026,2.0, canada
+TX1002,Galileo Galilei,Electronics   ,$ 234.6,2026.06.15,1.0,UK
+TX1003,ada lovelace,Sports,$767.22,10-Jul-2026,8.0,Germany
+TX1004,isaac newton,Home & Kitchen,1046.76,2026/08/20,1.0,France
+TX1005,RICHARD FEYNMAN,books,$ 1289.0,25-09-2026,9.0,UNITED STATES  
+TX1006, ALBERT EINSTEIN,HOME & KITCHEN,$495.68,"Oct 05, 2026",6.0, canada
+TX1007,Isaac Newton,Home & Kitchen   ,338.16,2026-05-01,-5.0,UK
+TX1008,galileo galilei,Electronics,$ 1069.6,05/12/2026,7.0,Germany
+TX1009,ADA LOVELACE,Home & Kitchen,"$1,216.16",2026.06.15,7.0,France
+TX1010,marie curie,sports,529.51,10-Jul-2026,3.0,UNITED STATES  
+TX1011,Galileo Galilei,HOME & KITCHEN,$ 153.3,2026/08/20,2.0, canada
+TX1012,galileo galilei,Electronics   ,,25-09-2026,9.0,UK
+TX1013, ALBERT EINSTEIN,Sports,602.38,"Oct 05, 2026",8.0,Germany
+TX1014,Nikola Tesla,Clothing,$ 781.4,,7.0,France
+TX1015,,home & kitchen,"$1,258.19",05/12/2026,9.0,UNITED STATES  
+TX1016,jane smith ,ELECTRONICS,1016.78,2026.06.15,4.0, canada
+TX1017,GALILEO GALILEI,Clothing   ,$ 1105.5,10-Jul-2026,4.0,UK
+TX1018,Nikola Tesla,Clothing,$321.52,2026/08/20,,Germany
+TX1019,jane smith ,Books,816.76,25-09-2026,1.0,France
+TX1020,ada lovelace,sports,$ 1046.7,"Oct 05, 2026",8.0,
+TX1021,JOHN DOE,HOME & KITCHEN,$350.54,2026-05-01,3.0, canada
+TX1022,Richard Feynman,Electronics   ,270.68,05/12/2026,7.0,UK
+TX1023,Nikola Tesla,Books,$ 1473.4,2026.06.15,2.0,Germany
+TX1024,charles darwin,Sports,,10-Jul-2026,2.0,France
+TX1025,JOHN DOE,books,398.64,2026/08/20,7.0,UNITED STATES  
+TX1026,Richard Feynman,SPORTS,$ 1494.4,25-09-2026,6.0, canada
+TX1027, ALBERT EINSTEIN,Sports   ,"$1,448.47","Oct 05, 2026",3.0,UK
+TX1028,isaac newton,Home & Kitchen,841.86,,9.0,Germany
+TX1029,MARIE CURIE,Sports,$ 1325.1,05/12/2026,6.0,France
+TX1030,,books,$291.17,2026.06.15,6.0,UNITED STATES  
+TX1031, ALBERT EINSTEIN,SPORTS,425.52,10-Jul-2026,1.0, canada
+TX1032,ada lovelace,Home & Kitchen   ,$ 1053.5,2026/08/20,4.0,UK
+TX1033, ALBERT EINSTEIN,Home & Kitchen,"$1,271.53",25-09-2026,6.0,Germany
+TX1034,Isaac Newton,Books,1285.92,"Oct 05, 2026",6.0,France
+TX1035,ada lovelace,clothing,$ 612.7,2026-05-01,5.0,UNITED STATES  
+TX1036,charles darwin,CLOTHING,,05/12/2026,, canada
+TX1037,ISAAC NEWTON,Sports   ,1277.88,2026.06.15,1.0,UK
+TX1038,jane smith ,Electronics,$ 1404.1,10-Jul-2026,8.0,Germany
+TX1039,marie curie,Sports,"$1,180.16",2026/08/20,5.0,France
+TX1040,charles darwin,books,1006.79,25-09-2026,5.0,
+TX1041,JANE SMITH ,BOOKS,$ 875.2,"Oct 05, 2026",7.0, canada
+TX1042,Richard Feynman,Books   ,"$25,000.00",,4.0,UK
+TX1043,Charles Darwin,Books,1410.80,05/12/2026,6.0,Germany
+TX1044,richard feynman,Books,$ 1460.8,2026.06.15,4.0,France
+TX1045,,home & kitchen,$433.04,10-Jul-2026,3.0,UNITED STATES  
+TX1046,jane smith ,CLOTHING,464.99,2026/08/20,7.0, canada
+TX1047,marie curie,Books   ,$ 733.6,25-09-2026,8.0,UK
+TX1048,isaac newton,Electronics,,"Oct 05, 2026",4.0,Germany
+TX1049,GALILEO GALILEI,Electronics,1491.74,2026-05-01,2.0,France
+TX1050, ALBERT EINSTEIN,electronics,$ 272.1,05/12/2026,3.0,UNITED STATES  
+TX1051,John Doe,ELECTRONICS,$36.93,2026.06.15,1.0, canada
+TX1052,marie curie,Home & Kitchen   ,745.90,10-Jul-2026,8.0,UK
+TX1053,JANE SMITH ,Electronics,$ 276.4,2026/08/20,3.0,Germany
+TX1054,Galileo Galilei,Books,$556.04,25-09-2026,,France
+TX1055,marie curie,sports,1118.81,"Oct 05, 2026",7.0,UNITED STATES  
+TX1056,jane smith ,ELECTRONICS,$ 1084.2,,5.0, canada
+TX1057,NIKOLA TESLA,Home & Kitchen   ,$469.01,05/12/2026,5.0,UK
+TX1058,Nikola Tesla,Home & Kitchen,818.38,2026.06.15,7.0,Germany
+TX1059,Richard Feynman,Electronics,$ 768.1,10-Jul-2026,9.0,France
+TX1060,,sports,,2026/08/20,5.0,
+TX1061,NIKOLA TESLA,ELECTRONICS,383.19,25-09-2026,1.0, canada
+TX1062,jane smith ,Home & Kitchen   ,$ 888.9,"Oct 05, 2026",1.0,UK
+TX1063,Richard Feynman,Clothing,"$1,468.55",2026-05-01,2.0,Germany
+TX1064,jane smith ,Books,735.25,05/12/2026,6.0,France
+TX1065,RICHARD FEYNMAN,home & kitchen,$ 1360.1,2026.06.15,9.0,UNITED STATES  
+TX1066,marie curie,ELECTRONICS,$657.25,10-Jul-2026,8.0, canada
+TX1067,Galileo Galilei,Books   ,531.62,2026/08/20,5.0,UK
+TX1068,isaac newton,Electronics,$ 971.2,25-09-2026,1.0,Germany
+TX1069,CHARLES DARWIN,Electronics,"$1,006.70","Oct 05, 2026",7.0,France
+TX1070,Galileo Galilei,clothing,1297.61,,5.0,UNITED STATES  
+TX1071,ada lovelace,BOOKS,$ 353.0,05/12/2026,6.0, canada
+TX1072,jane smith ,Books   ,,2026.06.15,,UK
+TX1073,ADA LOVELACE,Clothing,862.29,10-Jul-2026,7.0,Germany
+TX1074,Galileo Galilei,Home & Kitchen,$ 1155.1,2026/08/20,3.0,France
+TX1075,,electronics,$74.97,25-09-2026,3.0,UNITED STATES  
+TX1076,charles darwin,SPORTS,1491.88,"Oct 05, 2026",5.0, canada
+TX1077,CHARLES DARWIN,Electronics   ,$ 710.2,2026-05-01,6.0,UK
+TX1078,John Doe,Electronics,$426.54,05/12/2026,9.0,Germany
+TX1079,Charles Darwin,Home & Kitchen,1326.41,2026.06.15,5.0,France
+TX1080,isaac newton,electronics,$ 1124.1,10-Jul-2026,1.0,
+TX1081,CHARLES DARWIN,CLOTHING,"$1,430.08",2026/08/20,4.0, canada
+TX1082,Galileo Galilei,Clothing   ,502.82,25-09-2026,5.0,UK
+TX1083,John Doe,Books,$ 833.6,"Oct 05, 2026",5.0,Germany
+TX1084,galileo galilei,Sports,,,7.0,France
+TX1085,GALILEO GALILEI,electronics,1470.69,05/12/2026,4.0,UNITED STATES  
+TX1086, ALBERT EINSTEIN,ELECTRONICS,$ 122.3,2026.06.15,1.0, canada
+TX1087,John Doe,Home & Kitchen   ,$465.49,10-Jul-2026,5.0,UK
+TX1088,galileo galilei,Clothing,294.46,2026/08/20,7.0,Germany
+TX1089, ALBERT EINSTEIN,Sports,$ 410.0,25-09-2026,6.0,France
+TX1000,,books,$733.07,"Oct 05, 2026",,UNITED STATES  
+TX1001,John Doe,CLOTHING,565.30,2026-05-01,5.0, canada
+TX1002,ada lovelace,Books   ,$ 598.1,05/12/2026,4.0,UK
+TX1003,RICHARD FEYNMAN,Home & Kitchen,"$1,267.88",2026.06.15,2.0,Germany
+TX1004,Isaac Newton,Home & Kitchen,1395.73,10-Jul-2026,4.0,France
+TX1005,Richard Feynman,electronics,$ 114.9,2026/08/20,3.0,UNITED STATES  
+TX1006,charles darwin,SPORTS,,25-09-2026,1.0, canada
+TX1007,ISAAC NEWTON,Books   ,1010.00,"Oct 05, 2026",8.0,UK
+TX1008,Charles Darwin,Clothing,$ 544.4,,5.0,Germany
+TX1009,Galileo Galilei,Home & Kitchen,$388.70,05/12/2026,4.0,France
